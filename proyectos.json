@@ -82,5 +82,17 @@
         "info": "Modelado de robot antiguo para fangame / personaje Cancelado.",
         "tipo": "imagen",
         "archivo": "drrr.png"
+    },
+    {
+        "titulo": "Vanny_Speedmodeling",
+        "info": "Video De Modelaje en velocidad rapida de un personaje ",
+        "tipo": "youtube",
+        "archivo": "https://www.youtube.com/watch?v=https://www.youtube.com/watch?v=UraFGvEAjWA"
+    },
+    {
+        "titulo": "Ribbit_v2Riggin",
+        "info": "Riggin de Ribbit V2 , preview antes de lanzamiento",
+        "tipo": "imagen",
+        "archivo": "https://pbs.twimg.com/media/HMCB5QIXMAAIoh5?format=jpg&name=large"
     }
 ]
