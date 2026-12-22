@@ -94,5 +94,23 @@
         "info": "Riggin de Ribbit V2 , preview antes de lanzamiento",
         "tipo": "imagen",
         "archivo": "https://pbs.twimg.com/media/HMCB5QIXMAAIoh5?format=jpg&name=large"
-    }
+    },
+    {
+        "titulo": "Pia In Game",
+        "info": "Testeo de Pia, personaje enemigo dentro del juego funcionando",
+        "tipo": "imagen",
+        "archivo": "https://pbs.twimg.com/media/G-OqmY0WIAAIuBn?format=png&name=medium"
+    },
+    {
+        "titulo": "grua In Game",
+        "info": "Testeo de Grua, Prop funcional dentro del juego y procedural",
+        "tipo": "imagen",
+        "archivo": "https://pbs.twimg.com/media/G-OpmonXMAAN98E?format=jpg&name=large"
+         },
+    {
+        "titulo": "Casillero prop",
+        "info": "Modelo de Casillero para el juego de chaoz at fazbear",
+        "tipo": "imagen",
+        "archivo": "https://pbs.twimg.com/media/G-LhawnW0AAKT1g?format=jpg&name=large"
+     }
 ]
