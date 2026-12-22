@@ -20,7 +20,7 @@
         }
 
         /* --- ESTILOS GENERALES --- */
-        * {
+- {
             margin: 0;
             padding: 0;
             box-sizing: border-box;
@@ -251,6 +251,24 @@
         
         .project-media img:hover {
             opacity: 0.9;
+        }
+
+        .video-responsive {
+            position: relative;
+            padding-bottom: 56.25%; /* Proporción 16:9 */
+            height: 0;
+            overflow: hidden;
+            width: 100%;
+            background-color: #000;
+        }
+
+        .video-responsive iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: 0;
         }
 
         /* --- SECCIÓN CONTACTO --- */
@@ -608,7 +626,24 @@
                     card.className = 'project-card';
 
                     let mediaHtml = '';
-                    if (proy.tipo === 'video') {
+                    const isYouTube = proy.tipo === 'youtube' || 
+                                      proy.archivo.includes('youtube.com/') || 
+                                      proy.archivo.includes('youtu.be/');
+
+                    if (isYouTube) {
+                        const match = proy.archivo.match(/(?:youtu\.be\/|youtube\.com\/(?:watch\?v=|embed\/|shorts\/))([^&?\s/]+)/);
+                        const videoId = match ? match[1] : '';
+                        mediaHtml = `
+                            <div class="video-responsive">
+                                <iframe 
+                                    src="https://www.youtube.com/embed/${videoId}" 
+                                    title="${proy.titulo}"
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                                    allowfullscreen>
+                                </iframe>
+                            </div>
+                        `;
+                    } else if (proy.tipo === 'video') {
                         mediaHtml = `
                             <video controls loop muted>
                                 <source src="${proy.archivo}" type="video/mp4">
@@ -616,7 +651,7 @@
                             </video>
                         `;
                     } else {
-                        mediaHtml = `<img src="${proy.archivo}" alt="${proy.titulo}">`;
+                        mediaHtml = `<img src="${proy.archivo}" alt="${proy.titulo}" loading="lazy">`;
                     }
 
                     card.innerHTML = `
