@@ -1,4 +1,10 @@
 [
+     {
+        "titulo": "Reparaciones 2026",
+        "info": "Corto animado para proyecto de titulo, corto con cual egrese de la carrera ",
+        "tipo": "youtube",
+        "archivo": "https://www.youtube.com/watch?v=3ErFjqhouQw"
+    },
     {
         "titulo": "Escena en fase spline / Proyecto de animacion",
         "info": "proceso de pasar de Blocking a Spline de una escena para un proyecto de animacion",
